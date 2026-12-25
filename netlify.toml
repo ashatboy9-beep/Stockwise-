@@ -1,0 +1,13 @@
+# Static frontend configuration for Netlify.
+# NOTE: SOCIALPILOT's backend API (server.ts — Gemini AI, scrypt auth,
+# server DB, Stripe Checkout/webhooks, and OAuth 2.0 routes) requires a Node.js
+# host such as Render, Railway, Fly.io, or Google Cloud Run.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

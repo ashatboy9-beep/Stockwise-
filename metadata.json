@@ -1,0 +1,6 @@
+{
+  "name": "SOCIALPILOT",
+  "description": "Your Social Media. One Command Centre. Plan content, generate AI captions, schedule posts, collaborate with teams, and analyze performance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
